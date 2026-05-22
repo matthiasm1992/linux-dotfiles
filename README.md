@@ -4,6 +4,6 @@
 
 Copy distro specific .bashrc/.zshrc to /home/<username> <br><br>
 **NOTE:** Add this to .bashrc/.zshrc: <br>
-_source "/home/$USER/.custom_config"_
+_source "/home/$USER/.aliases"_
 
 <hr>

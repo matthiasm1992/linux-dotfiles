@@ -1,4 +1,3 @@
-# Custom Aliases
 alias di="sudo dnf install"
 alias du="sudo dnf upgrade -y"
 alias ds="dnf search"
@@ -26,3 +25,9 @@ alias ga="git add"
 alias gaa="git add ."
 alias gp="git push"
 alias gs="git status"
+
+# Dev Stuff
+alias c="code ."
+alias ni="npm install"
+alias nrd="npm run dev"
+alias cva="npm create vite@latest"

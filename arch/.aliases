@@ -1,10 +1,10 @@
-# Custom Aliases
 alias usys="sudo pacman -Syu --needed --noconfirm && yay -Syu --needed --noconfirm"
 alias pi="sudo pacman -S --needed --noconfirm"
 alias ps="pacman -Ss"
 alias yi="yay -S --needed --noconfirm"
 alias ys="yay -Ss"
 alias rb="reboot"
+alias srb="sudo reboot"
 alias po="systemctl poweroff"
 alias spo="sudo systemctl poweroff"
 alias nc="nordvpn connect"
@@ -22,3 +22,9 @@ alias ga="git add"
 alias gaa="git add ."
 alias gp="git push"
 alias gs="git status"
+
+# Dev Stuff
+alias c="code ."
+alias ni="npm install"
+alias nrd="npm run dev"
+alias cva="npm create vite@latest"

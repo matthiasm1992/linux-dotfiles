@@ -1,4 +1,3 @@
-# Custom Aliases
 alias usys="sudo apt update && sudo apt upgrade -y"
 alias aupd="sudo apt update"
 alias aupg="sudo apt upgrade -y"
@@ -26,3 +25,9 @@ alias ga="git add"
 alias gaa="git add ."
 alias gp="git push"
 alias gs="git status"
+
+# Dev Stuff
+alias c="code ."
+alias ni="npm install"
+alias nrd="npm run dev"
+alias cva="npm create vite@latest"

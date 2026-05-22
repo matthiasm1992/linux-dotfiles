@@ -1,0 +1,21 @@
+alias ff="echo; fastfetch; echo"
+alias bi="brew install"
+alias bic="brew install --cask"
+alias bupd="brew update"
+alias bupg="brew upgrade"
+
+# Git Commands
+alias gcl="git clone --depth=1"
+alias gi="git init"
+alias gc="git commit"
+alias ga="git add"
+alias gaa="git add ."
+alias gp="git push"
+alias gs="git status"
+
+# Dev Stuff
+alias c="code ."
+alias lsvr="live-server . --port=1337"
+alias cva="npm create vite@latest"
+alias ni="npm i"
+alias nrd="npm run dev"

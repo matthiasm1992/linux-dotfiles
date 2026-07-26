@@ -3,6 +3,7 @@ alias bi="brew install"
 alias bic="brew install --cask"
 alias bupd="brew update"
 alias bupg="brew upgrade"
+alias l="ls -lah"
 
 # Git Commands
 alias gcl="git clone --depth=1"
@@ -19,3 +20,4 @@ alias lsvr="live-server . --port=1337"
 alias cva="npm create vite@latest"
 alias ni="npm i"
 alias nrd="npm run dev"
+alias p="python3"

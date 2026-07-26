@@ -16,6 +16,7 @@ alias fr="flatpak remove"
 alias fu="flatpak update"
 alias ff="fastfetch"
 alias lsvr="live-server . --port=1337"
+alias l="ls -lah"
 
 # Git Commands
 alias gcl="git clone --depth=1"
@@ -31,3 +32,4 @@ alias c="code ."
 alias ni="npm install"
 alias nrd="npm run dev"
 alias cva="npm create vite@latest"
+alias p="python3"

@@ -13,6 +13,7 @@ alias ns="nordvpn status"
 alias sw="shotwell"
 alias utar="tar xvf"
 alias ff="fastfetch"
+alias l="ls -lah"
 
 # Git Commands
 alias gcl="git clone --depth=1"
@@ -28,3 +29,4 @@ alias c="code ."
 alias ni="npm install"
 alias nrd="npm run dev"
 alias cva="npm create vite@latest"
+alias p="python3"

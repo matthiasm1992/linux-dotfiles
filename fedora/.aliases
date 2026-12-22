@@ -16,7 +16,7 @@ alias fr="flatpak remove"
 alias fu="flatpak update"
 alias ff="fastfetch"
 alias lsvr="live-server . --port=1337"
-alias l="ls -lah"
+alias l="eza -lah --icons"
 
 # Git Commands
 alias gcl="git clone --depth=1"

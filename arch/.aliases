@@ -13,7 +13,7 @@ alias ns="nordvpn status"
 alias sw="shotwell"
 alias utar="tar xvf"
 alias ff="fastfetch"
-alias l="ls -lah"
+alias l="eza -lah --icons"
 
 # Git Commands
 alias gcl="git clone --depth=1"
